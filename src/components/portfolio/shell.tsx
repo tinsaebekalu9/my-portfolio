@@ -33,8 +33,8 @@ export function PortfolioShell({ children }: { children: ReactNode }) {
   return (
     <div className="portfolio-shell">
       <header className="site-header">
-        <Link to="/" className="wordmark" aria-label="Seble Mamush home">
-          seble<span>.</span>
+        <Link to="/" className="wordmark" aria-label="Tinsae Bekalu home">
+          tinsae<span>.</span>
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           {navigation.map(([label, path]) => (
@@ -133,7 +133,7 @@ export function PortfolioShell({ children }: { children: ReactNode }) {
           </a>
           <a
             href={`mailto:${email}`}
-            aria-label="Email Seble"
+            aria-label="Email tinsae"
             title="Email"
             className="social-email"
           >
@@ -141,8 +141,7 @@ export function PortfolioShell({ children }: { children: ReactNode }) {
           </a>
         </div>
         <p>
-          © {new Date().getFullYear()} Seble Mamush · Built with <Heart size={13} /> and curiosity.
-        </p>
+© {new Date().getFullYear()} Tinsae Bekalu · Built with <Heart size={13} /> and curiosity.        </p>
         <p>Thoughtfully built. Always learning.</p>
       </footer>
     </div>
@@ -151,7 +150,7 @@ export function PortfolioShell({ children }: { children: ReactNode }) {
 export function Portrait({ large = false }: { large?: boolean }) {
   return (
     <div className={large ? "portrait portrait-large" : "portrait"}>
-      <img src={portrait.url} alt="Seble Mamush portrait" width={408} height={941} loading="lazy" />
+      <img src={portrait.url} alt="Tinsae Bekalu portrait" width={408} height={941} loading="lazy" />
     </div>
   );
 }

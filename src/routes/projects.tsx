@@ -8,7 +8,7 @@ export const Route = createFileRoute("/projects")({
   head: () =>
     pageHead(
       "Projects",
-      "Explore Seble Mamush’s projects in accessible AI, machine learning, mobile development, and Java software.",
+      "Explore Tinsae Bekalu's projects in accessible AI, machine learning, mobile development, and Java software.",
     ),
   component: Projects,
 });

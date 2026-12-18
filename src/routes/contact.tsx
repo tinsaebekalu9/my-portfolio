@@ -8,14 +8,13 @@ export const Route = createFileRoute("/contact")({
   head: () =>
     pageHead(
       "Contact",
-      "Get in touch with Seble Mamush about software engineering internships, collaborations, and new ideas.",
+      "Get in touch with Tinsae Bekalu about software engineering internships, collaborations, and new ideas.",
     ),
   component: Contact,
 });
 
 type Status = "idle" | "sending" | "sent" | "mailto" | "error";
 
-// How long the success message stays visible (in milliseconds). 60000 = 1 minute.
 const SUCCESS_VISIBLE_MS = 60_000;
 
 const WEB3FORMS_KEY = "145e2519-36b0-40da-a81c-bcfbe8358e84"; // የራስሽን Web3Forms Access Key እዚህ አስገቢ (ካለሽ)
@@ -26,7 +25,6 @@ function Contact() {
   const [copyError, setCopyError] = useState(false);
   const [status, setStatus] = useState<Status>("idle");
 
-  // Hide the green "Message sent successfully" box by itself after a while.
   useEffect(() => {
     if (status !== "sent") return;
     const timer = window.setTimeout(() => setStatus("idle"), SUCCESS_VISIBLE_MS);
@@ -105,7 +103,6 @@ function Contact() {
 
     setStatus("sending");
 
-    // 1. መጀመሪያ በWeb3Forms ይሞክራል (key ካለ)
     if (WEB3FORMS_KEY) {
       try {
         const response = await fetch("https://api.web3forms.com/submit", {
@@ -127,11 +124,9 @@ function Contact() {
           return;
         }
       } catch {
-        // Web3Forms ቢכשል ወደ Formspree ይቀጥላል
       }
     }
 
-    // 2. Web3Forms ከሌለ ወይም ካልሰራ በFormspree ይልካል
     const sentWithFormspree = await sendViaFormspree(name, senderEmail, message);
     if (sentWithFormspree) {
       form.reset();
@@ -199,7 +194,7 @@ function Contact() {
             </span>
             <div>
               <span>GITHUB</span>
-              <p>seblemamush93-gif</p>
+              <p>tinsaebekalu9-gif</p>
             </div>
             <ArrowUpRight />
           </a>

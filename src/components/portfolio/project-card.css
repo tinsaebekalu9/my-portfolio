@@ -214,7 +214,7 @@ article.project-card:hover .project-visual img {
   color: var(--pj);
 }
 
-/* seble-art */
+/* tinsae-art */
 article.project-card.project-chat,
 .project-dialog.project-chat {
   --pj: #0f7b5f;

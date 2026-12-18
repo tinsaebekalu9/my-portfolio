@@ -20,8 +20,8 @@ const portrait = {
 export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
-      "Seble Mamush · Software Engineering Student",
-      "Software engineering student and AI developer building thoughtful web, mobile, and intelligent applications. Explore Seble Mamush’s portfolio, projects, and CV.",
+      "Tinsae Bekalu · Software Engineering Student",
+      "Software engineering student and AI developer building thoughtful web, mobile, and intelligent applications. Explore Tinsae Bekalu’s portfolio, projects, and CV.",
     ),
   component: Index,
 });
@@ -32,7 +32,7 @@ function Index() {
         <img
           className="hero-art"
           src={portrait.url}
-          alt="Seble Mamush portrait"
+          alt=" Tinsae Bekalu portrait"
           width={721}
           height={1280}
           fetchPriority="high"
@@ -43,10 +43,10 @@ function Index() {
             <span className="status-dot" /> AVAILABLE FOR INTERNSHIPS & COLLABORATIONS
           </span>
           <p className="hero-intro">
-            Hello, I’m Seble <span className="wave">✳</span>
+            Hello, I’m Tinsae <span className="wave">✳</span>
           </p>
           <h1>
-            Seble Mamush<span className="text-primary">.</span>
+         Tinsae Bekalu<span className="text-primary">.</span>
           </h1>
           <p className="hero-role">
             Software engineering student.

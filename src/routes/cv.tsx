@@ -7,7 +7,7 @@ export const Route = createFileRoute("/cv")({
   head: () =>
     pageHead(
       "CV",
-      "View and save Seble Mamush's curriculum vitae, education, technical skills, projects, and volunteering experience.",
+      "View and save Tinsae Bekalu's curriculum vitae, education, technical skills, projects, and volunteering experience.",
     ),
   component: CV,
 });
@@ -58,8 +58,8 @@ const cvProjects = [
 type CvFormat = { url: string; filename: string; description: string; mime: string; ext: string };
 
 const CV_PDF: CvFormat = {
-  url: "/Seble-Mamush-CV.pdf",
-  filename: "Seble-Mamush-CV.pdf",
+  url: "/Tinsae-BekaluCV.pdf",
+  filename: "Tinsae-BekaluCV.pdf",
   description: "PDF document",
   mime: "application/pdf",
   ext: ".pdf",
@@ -115,10 +115,10 @@ function CV() {
       <article className="cv-document">
         <header className="cv-header">
           <div className="cv-photo-wrap">
-            <img className="cv-photo" src={portraitImages.cv} alt="Seble Mamush portrait" />
+            <img className="cv-photo" src={portraitImages.cv} alt="tinsae Mamush portrait" />
           </div>
           <div className="cv-headline">
-            <h2>Seble Mamush</h2>
+            <h2>Tinsae Bekalu</h2>
             <p>Software Engineering Student &middot; AI &amp; Application Developer</p>
             <div className="cv-contacts">
               <span className="cv-badge">
@@ -130,7 +130,7 @@ function CV() {
               </a>
               <a className="cv-badge" href={github} target="_blank" rel="noreferrer">
                 <Github />
-                seblemamush93-gif
+                tinsaebekalu9-gif
               </a>
             </div>
           </div>

@@ -7,7 +7,7 @@ export const Route = createFileRoute("/about")({
   head: () =>
     pageHead(
       "About",
-      "Meet Seble Mamush, a software engineering student, developer, and volunteer technology trainer in Ethiopia.",
+      "Meet Tinsae Bekalu, a software engineering student, developer, and volunteer technology trainer in Ethiopia.",
     ),
   component: About,
 });
@@ -33,11 +33,11 @@ function About() {
       <section className="about-layout">
         <div className="about-portrait">
           <Portrait large />
-          <span className="portrait-caption">SEBLE MAMUSH · ETHIOPIA</span>
+          <span className="portrait-caption">Tinsae Bekalu · ETHIOPIA</span>
         </div>
         <div className="about-copy">
           <h2>
-            Hi, I’m Seble<span className="text-primary">.</span>
+            Hi, I’m Tinsae<span className="text-primary">.</span>
           </h2>
           <p>
             I am a 4th-year Software Engineering student passionate about developing clean,

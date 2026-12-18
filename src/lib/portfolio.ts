@@ -1,8 +1,8 @@
-﻿export const email = "seblemamush93@gmail.com";
-export const github = "https://github.com/seblemamush93-gif";
-export const telegram = "https://t.me/seblim12";
-export const youtube = "https://youtube.com/@kingmass-q2s";
-export const whatsapp = "https://wa.me/251963488480";
+﻿export const email = "tinsaebekalu95@gmail.com";
+export const github = "https://github.com/tinsaebekalu9";
+export const telegram = "https://t.me/@Tinsu1996";
+export const youtube = "https://youtube.com/@TinsaeBekalu";
+export const whatsapp = "https://wa.me/251900304350";
 export const portraitImages = {
   hero: "/images/hero-portrait.png",
   about: "/images/about-portrait.png",
@@ -74,7 +74,7 @@ export const projects = [
       "Order status tracking",
       "Rider chat",
     ],
-    repo: "https://github.com/seblemamush93-gif/food-delivery",
+    repo: "https://github.com/tinsaebekalu9-gif/food-delivery",
     featured: true,
   },
   {
@@ -91,7 +91,7 @@ export const projects = [
       "Java Swing interface",
       "MySQL database (XAMPP)",
     ],
-    repo: "https://github.com/seblemamush93-gif/chatapplication",
+    repo: "https://github.com/tinsaebekalu9-gif/chatapplication",
     featured: false,
   },
   {
@@ -103,19 +103,7 @@ export const projects = [
       "A student registration system built with HTML, CSS, and Java and running on XAMPP, for registering students and keeping their information organized.",
     stack: ["HTML", "CSS", "Java", "XAMPP"],
     features: ["Student registration", "Student records", "Organized information"],
-    repo: "https://github.com/seblemamush93-gif/student-registration-system",
-    featured: false,
-  },
-  {
-    id: "house",
-    name: "House Price Prediction",
-    category: "AI & ML",
-    subtitle: "Turning data into better decisions.",
-    description:
-      "A machine-learning project analyzing real estate data and predicting housing prices based on property features using regression models.",
-    stack: ["Python", "Pandas", "Scikit-Learn"],
-    features: ["Real estate feature analysis", "Regression models", "Housing value prediction"],
-    repo: "https://github.com/seblemamush93-gif/house-price-prediction",
+    repo: "https://github.com/tinsaebekalu9-gif/student-registration-system",
     featured: false,
   },
   {
@@ -127,7 +115,7 @@ export const projects = [
       "A desktop and web application for student records, automated grade calculations, and academic report generation.",
     stack: ["Java", "PHP", "MySQL", "Swing"],
     features: ["Student records", "Automated grade calculations", "Academic reports"],
-    repo: "https://github.com/seblemamush93-gif/student-grade-management",
+    repo: "https://github.com/tinsaebekalu9-gif/student-grade-management",
     featured: false,
   },
   {
@@ -139,7 +127,7 @@ export const projects = [
       "A custom desktop calculator featuring arithmetic evaluations and smart single-digit backspace undo functionality.",
     stack: ["Java", "Swing GUI"],
     features: ["Arithmetic operations", "Single-digit backspace undo", "Desktop interface"],
-    repo: "https://github.com/seblemamush93-gif/java-calculator",
+    repo: "https://github.com/tinsaemamush93-gif/java-calculator",
     featured: false,
   },
 ];
@@ -147,9 +135,9 @@ export type Project = (typeof projects)[number];
 export function pageHead(title: string, description: string) {
   return {
     meta: [
-      { title: `${title} \u2014 Seble Mamush` },
+      { title: `${title} \u2014 tinsae Bekalu` },
       { name: "description", content: description },
-      { property: "og:title", content: `${title} \u2014 Seble Mamush` },
+      { property: "og:title", content: `${title} \u2014 tinsae Bekalu` },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

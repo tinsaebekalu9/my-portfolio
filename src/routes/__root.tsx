@@ -79,13 +79,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Seble Mamush — Software Engineer" },
-      { name: "description", content: "Seble Mamush’s personal software engineering portfolio." },
-      { name: "author", content: "Seble Mamush" },
-      { property: "og:title", content: "Seble Mamush — Software Engineer" },
+      { title: "Tinsae Bekalu — Software Engineer" },
+      { name: "description", content: "Tinsae Bekalu’s personal software engineering portfolio." },
+      { name: "author", content: "Tinsae  Bekalu " },
+      { property: "og:title", content: "Tinsae Bekalu — Software Engineer" },
       {
         property: "og:description",
-        content: "Seble Mamush’s personal software engineering portfolio.",
+        content: "Tinsae Bekalu’s personal software engineering portfolio.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
